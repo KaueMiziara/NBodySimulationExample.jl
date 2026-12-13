@@ -1,0 +1,7 @@
+name = "MiniNBody"
+uuid = "aa78bf8b-3572-4ed2-b645-b8f5aea55b81"
+authors = ["Kauê Miziara <kauemiziara@gmail.com>"]
+version = "1.0.0-DEV"
+
+[compat]
+julia = "1.12"

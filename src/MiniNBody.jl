@@ -1,5 +1,8 @@
 module MiniNBody
 
-# Write your package code here.
+using StaticArrays: SVector
+export ParticleSystem, nparticles, spatial_dim, masses, positions, velocities
+
+include("system.jl")
 
 end

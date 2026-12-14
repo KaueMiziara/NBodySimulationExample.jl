@@ -10,5 +10,8 @@ using JET
     @testset "Code linting (JET.jl)" begin
         JET.test_package(MiniNBody; target_modules=(MiniNBody,))
     end
-    # Write your tests here.
+
+    @testset "Particle System" begin
+        include("test_system.jl")
+    end
 end

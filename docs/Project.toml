@@ -1,3 +1,6 @@
 [deps]
 Documenter = "e30172f5-a6a5-5a46-863b-614d45cd2de4"
 MiniNBody = "aa78bf8b-3572-4ed2-b645-b8f5aea55b81"
+
+[compat]
+Documenter = "1.20.0"
